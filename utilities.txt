@@ -1,2 +1,16 @@
   git config --global user.email "rafaelrdias@yahoo.com.br"
   git config --global user.name "rafaelrdias"
+
+ocid1.tenancy.oc1..aaaaaaaakzuzfystmhyj7je5x7ymwd3ofd7wb6rtsfrx7nvbo272vta3rwna
+
+ocid1.datascienceproject.oc1.sa-saopaulo-1.amaaaaaad6nji3aarpr54ridavh63zdopcca7ftl2xeaz75n2dvdkoa7alnq
+
+ocid1.loggroup.oc1.sa-saopaulo-1.amaaaaaad6nji3aawnvrpcnsilhr7icd4thlykdhxc3lo7bo6k2y553uy6hq
+
+ocid1.log.oc1.sa-saopaulo-1.amaaaaaad6nji3aamuyzqpvmh2e7ybtigs3bw26mphwnt6v2e6frypkntlha
+
+ocid1.subnet.oc1.sa-saopaulo-1.aaaaaaaasmosrysm3dcujmbczout2tjbojwdaikc3v52tobwjcg75ntsitsa
+
+bucket-data-science
+
+idajmumkp9ca
